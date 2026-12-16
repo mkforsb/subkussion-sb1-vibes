@@ -2,7 +2,7 @@
 
 A two-channel **bass percussion** synthesizer: kicks, 808s, sub drops, toms,
 Reese hits and growling one-shots. It is a sibling of
-[Xenokussion XK-1](https://github.com/mkforsb/xenokussion-xk1-slop) and keeps
+[Xenokussion XK-1](https://github.com/mkforsb/xenokussion-xk1-vibes) and keeps
 its frame: two channels, a trigger pad per channel, a plate reverb per channel,
 MUTATE and RND. Xenokussion's eight engines are replaced by eight oscillator
 engines built for low end (virtual analog, unison, FM, phase distortion,
